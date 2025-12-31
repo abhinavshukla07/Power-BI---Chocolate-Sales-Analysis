@@ -12,9 +12,12 @@ Tools and skills used:-
 3. Data Modelling
 4. Time intelligence
 
+#Dashboard Preview
+![Overview](Screenshots/Screenshot%202025-10-07%20112836.png)
+
 # How to use 
 1. Download the .PBIX file
-2. Open in Power BI desktop
+2. Open in Power BI Desktop
 
 Hope you like it.....
 
